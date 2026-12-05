@@ -1,0 +1,154 @@
+fact_id,source_id,fact_type,fact_text,critical
+S01-F01,S01,number,Check/care for feet every day; inspect shoes and socks daily for worn spots that can cause sores,Y
+S01-F02,S01,action,Take any medicine or insulin as instructed,Y
+S01-F03,S01,timing,See provider every 3 months or as instructed,Y
+S01-F04,S01,timing,"A1C every 6 months if well controlled, every 3 months if not",Y
+S01-F05,S01,timing,Kidney tests and cholesterol/triglyceride tests every year,N
+S01-F06,S01,timing,Visit dentist every 6 months; eye doctor once a year or as instructed,N
+S01-F07,S01,action,Always check with provider before starting an exercise program,Y
+S01-F08,S01,warning,Bring food or juice when exercising in case blood sugar gets too low,Y
+S01-F09,S01,number,"Exercise 30 to 60 minutes every day (walking, jogging, biking); avoid sitting more than 30 minutes at a time",N
+S01-F10,S01,warning,Certain diabetes medicines may not be safe in pregnancy; talk to provider if thinking of becoming pregnant,Y
+S01-F11,S01,action,Contact provider if blood sugar is too high or too low and you do not understand why,Y
+S01-F12,S01,action,Do not smoke or use e-cigarettes; smoking makes diabetes worse,N
+S01-F13,S01,action,Wear a diabetes ID bracelet for emergencies,N
+S01-F14,S01,number,Many people check blood sugar once or twice a day or less; some more; a few times a week if well controlled,N
+S01-F15,S01,exception,"Reasons to check blood sugar: detect hypoglycemia risk from medicines, adjust insulin/medicine dose, guide food and activity choices",N
+S01-F16,S01,action,Bring glucose meter or CGM device to provider visits,N
+S02-F01,S02,warning,"High blood pressure can lead to stroke, heart attack, heart failure, kidney disease, early death",Y
+S02-F02,S02,number,Blood pressure too high for most people at systolic 130 or higher or diastolic 80 or higher,Y
+S02-F03,S02,exception,Some people 60+ may have a different goal; some have lower goals; provider sets personal goal,Y
+S02-F04,S02,warning,"BP medicines can raise risk of falls, especially in older adults who take more medicines",Y
+S02-F05,S02,action,"Provider prescribes, monitors and adjusts medicines",N
+S02-F06,S02,number,"Sodium less than 1,500 mg per day",Y
+S02-F07,S02,number,Alcohol no more than 1 drink a day for women and 2 a day for men,Y
+S02-F08,S02,number,"Exercise at least 40 minutes moderate-to-vigorous aerobic, 3 to 4 days a week, aiming for at least 150 minutes per week",Y
+S02-F09,S02,action,Quit smoking; ask provider for a program,N
+S02-F10,S02,action,Stay at healthy weight; eat heart-healthy diet with potassium and fiber; drink plenty of water; reduce stress,N
+S03-F01,S03,action,Never change oxygen flow without asking your provider,Y
+S03-F02,S03,action,Always have a back-up oxygen supply at home or when out; keep oxygen supplier phone number with you,Y
+S03-F03,S03,action,"Take quick-relief inhaler when short of breath, always per provider instructions so you do not take too much",Y
+S03-F04,S03,action,Take long-term medicines every day,Y
+S03-F05,S03,number,Oxygen may need to be kept above 90% (measured with oximeter); ask provider what saturation to aim for,Y
+S03-F06,S03,warning,"Call provider if breathing is getting harder, faster than before, or shallow so you cannot get a deep breath",Y
+S03-F07,S03,warning,"Call provider if you need to lean forward to breathe, cannot speak a few words without shortness of breath, or use rib muscles to breathe",Y
+S03-F08,S03,warning,"Call provider for more frequent headaches, sleepiness or confusion",Y
+S03-F09,S03,warning,Call provider for fever or coughing up dark mucus,Y
+S03-F10,S03,warning,Call provider if fingertips or skin around fingernails are blue,Y
+S03-F11,S03,action,"Get a flu shot every year; ask about pneumococcal, RSV, Tdap, Zoster and COVID-19 vaccines",N
+S03-F12,S03,action,"Quit smoking; avoid smokers, smoke, strong odors and fumes; do not allow smoking at home",N
+S03-F13,S03,action,Wash hands often; stay away from crowds; ask visitors with colds to wear masks or visit later,N
+S03-F14,S03,number,Eat smaller meals more often (such as 6 a day); do not drink a lot of liquid before or with meals,N
+S03-F15,S03,action,Ask provider before choosing how far to walk or how long to ride a bike; ask whether oxygen is needed during activity,N
+S03-F16,S03,timing,"Follow up with primary care provider, respiratory therapist, pulmonologist, smoking-cessation help, physical therapist as asked",N
+S04-F01,S04,warning,"Emergency: go to ER or call EMS right away for drowsiness/confusion, severe shortness of breath at rest, severe chest pain, bluish lips/face, extreme difficulty breathing, rapid pulse, severe anxiety due to breathlessness",Y
+S04-F02,S04,number,"Peak flow below 50% of personal best = severe attack, go to ER/call EMS; 50% to 80% = moderate attack, contact provider right away",Y
+S04-F03,S04,action,"Take long-term (control) medicines every day, even when you feel OK",Y
+S04-F04,S04,action,Quick-relief (rescue) medicines for attacks and just before physical activity,Y
+S04-F05,S04,warning,Tell provider if using quick-relief medicine twice a week or more: asthma may not be under control,Y
+S04-F06,S04,warning,"Contact provider right away if attack needs more medicine than recommended, symptoms worsen or do not improve, or short of breath while talking",Y
+S04-F07,S04,warning,A severe asthma attack requires a visit to your provider and may require hospital stay,Y
+S04-F08,S04,warning,Asthma attacks can last minutes to days and become dangerous if airflow is severely blocked,N
+S04-F09,S04,warning,Certain medicines such as aspirin and other NSAIDs can trigger asthma,N
+S04-F10,S04,action,"Asthma action plan: medicines when stable, triggers and how to avoid them, how to recognize worsening and when to contact provider",Y
+S04-F11,S04,action,Eliminate tobacco smoke from the home; smoking outside is not enough,Y
+S04-F12,S04,action,"Reduce triggers: allergy-proof bedding covers, remove bedroom carpets, unscented cleaners, low humidity and fix leaks, keep food in containers (cockroaches), keep pets out of bedroom",N
+S04-F13,S04,exception,No cure for asthma; with self-care and treatment most people can lead a normal life,N
+S04-F14,S04,warning,Complications can be severe and include death,N
+S05-F01,S05,action,Take all medicines as directed,Y
+S05-F02,S05,warning,"Tell pharmacist/doctor about new problems like nausea, diarrhea, itching or rash",Y
+S05-F03,S05,action,"Tell pharmacist/doctor if you have trouble taking medicines, including forgetting",Y
+S05-F04,S05,action,"Tell pharmacist/doctor about changes in diet or health, pregnancy or breastfeeding, or trouble paying for medicines",Y
+S05-F05,S05,action,"Make a list of all medicines including over-the-counter, vitamins, supplements, cold and pain medicines for pharmacist and doctor",Y
+S05-F06,S05,warning,"Some safe medicines can mix badly with others, including some prescription with over-the-counter; ask doctor/pharmacist which should not be taken together",Y
+S05-F07,S05,action,Ask pharmacist: what to do if you miss a dose or take too much,Y
+S05-F08,S05,action,"Ask pharmacist when and how much to take each medicine, how long to use it, and whether you can stop if you feel better",Y
+S05-F09,S05,action,"Ask pharmacist about side effects, storage (fridge?), and foods, drinks or activities to avoid",N
+S05-F10,S05,action,Ask doctor for referral to diabetes self-management education and support (DSMES),N
+S06-F01,S06,warning,"Untreated high blood pressure can lead to heart disease, stroke, loss of eyesight, chronic kidney disease",N
+S06-F02,S06,number,"Elevated BP: 120-129 systolic and under 80 diastolic: lifestyle changes, medicines rarely used",Y
+S06-F03,S06,number,Stage 1: 130-139 systolic or 80-89 diastolic; medicines may be recommended if it stays at or above 130/80 but below 140/90,Y
+S06-F04,S06,number,Stage 2: 140+ systolic or 90+ diastolic; medicines and lifestyle changes most likely recommended; may start two or more medicines,Y
+S06-F05,S06,action,"BP should be measured outside provider's office/hospital (home, pharmacy) before final diagnosis",N
+S06-F06,S06,number,"Higher risk (heart disease, diabetes, prior stroke): medicines may start at lower readings; common target below 130/80",Y
+S06-F07,S06,action,Never change the dose or stop taking a medicine on your own; always talk to your provider first,Y
+S06-F08,S06,action,Tell provider as soon as possible about side effects; changing dose or timing can often reduce them,Y
+S06-F09,S06,warning,"Common side effects: cough, diarrhea/constipation, dizziness, erection problems, nervousness, tiredness, headache, nausea/vomiting, rash, unexplained weight change",N
+S06-F10,S06,warning,"Vitamins, supplements, foods, alcohol or other medicines may change how a drug acts; ask provider what to avoid",Y
+S06-F11,S06,exception,"Medicine types: diuretics, ACE inhibitors, ARBs, calcium channel blockers; beta-blockers now usually only if these are not adequate",N
+S06-F12,S06,action,Most often a single medicine first; provider and patient decide which type; may need more than one,N
+S07-F01,S07,action,"Clean hands before changing dressing (alcohol-based cleanser, or wash with soap 15 to 30 seconds, rinse, dry with clean towel); clean hands again after removing old dressing and when finished",Y
+S07-F02,S07,action,Provider tells you how often to change the dressing,Y
+S07-F03,S07,action,"Use a clean (not sterile) medical glove to remove old dressing; if stuck, wet it and try again unless provider said to pull it off dry",N
+S07-F04,S07,warning,"Do not use skin cleansers, alcohol, peroxide, iodine, or antibacterial soap on the wound; they damage tissue and slow healing",Y
+S07-F05,S07,action,Clean around wound with normal saline or mild soapy water using gauze or soft cloth,Y
+S07-F06,S07,action,"If asked to irrigate: syringe of salt water or soapy water as provider recommends, held 1 to 6 inches (2.5 to 15 cm) from wound",N
+S07-F07,S07,warning,"Do not put lotion, cream or herbal remedies on or around the wound unless provider says OK",Y
+S07-F08,S07,action,Use a dressing only once; never reuse it,Y
+S07-F09,S07,action,"Throw away used dressing and supplies in a waterproof plastic bag, closed tightly and doubled",N
+S07-F10,S07,action,Wash soiled laundry separately; ask provider about adding bleach,N
+S07-F11,S07,warning,"Call provider for more redness, pain, swelling or bleeding at the wound",Y
+S07-F12,S07,warning,"Call provider if wound is larger, deeper, or looks dried out or dark",Y
+S07-F13,S07,warning,"Call provider if drainage increases or becomes thick, tan, green or yellow, or smells bad (pus)",Y
+S07-F14,S07,number,Call provider if temperature is 100.5 F (38 C) or higher,Y
+S07-F15,S07,exception,Wound heals from inside to outside; dressing absorbs drainage and keeps skin from closing before wound fills in,N
+S08-F01,S08,action,Tell nurse and providers about past medicine allergies or side effects,Y
+S08-F02,S08,action,"Make sure team knows all medicines, supplements and herbs you took before admission; bring a list or the medicines",Y
+S08-F03,S08,warning,Do not take medicines you brought from home unless provider says OK; tell nurse if you take your own medicine,Y
+S08-F04,S08,action,"Ask what each medicine is for, what side effects to watch for and what to tell the nurse",Y
+S08-F05,S08,action,Know medicine names and times; ask nurse to tell you what is being given; keep a list of medicines and times,N
+S08-F06,S08,warning,Speak up if you think you are getting the wrong medicine or at the wrong time,Y
+S08-F07,S08,action,"Every medicine container (syringe, tube, bag, pill bottle) should be labeled with your name and medicine name; if no label, ask the nurse",Y
+S08-F08,S08,warning,"High-alert medicines (blood thinners, insulin, narcotic pain medicines) can cause harm if given incorrectly; ask about extra safety steps",Y
+S08-F09,S08,exception,"Rights of medication administration: right medicine, dose, patient, time, route, documentation, reason, response",N
+S08-F10,S08,exception,Verbal orders: nurse should repeat prescription back to provider; team checks new medicines for bad reactions with current ones,N
+S08-F11,S08,exception,Electronic prescriptions are easier to read and have safeguards that reduce errors,N
+S09-F01,S09,timing,"Blood sugar checks every day, up to several times a day as directed; keep a record and share with care team",Y
+S09-F02,S09,warning,"Daily foot check; tell doctor immediately about cuts, sores, blisters, redness, swelling, corns, calluses or skin/nail changes",Y
+S09-F03,S09,action,"Take diabetes medicine in the amount prescribed, even when you feel good",Y
+S09-F04,S09,number,30 minutes of moderate activity on most days; at least 150 minutes a week,N
+S09-F05,S09,timing,A1C test every 3 months if treatment changed or goals not met; every 6 months if goals met,Y
+S09-F06,S09,timing,"Doctor visit every 3 months if goals not met; every 6 months if met; BP, weight, plan and medicines reviewed",Y
+S09-F07,S09,timing,"Yearly: flu shot, kidney tests, cholesterol test, dilated eye exam, hearing check, complete foot check, dental exam",Y
+S09-F08,S09,timing,"Pneumonia shot as adult before 65, two more doses at 65 or older",N
+S09-F09,S09,timing,Hepatitis B shot if 60 or younger and not previously vaccinated; talk to doctor if over 60,N
+S09-F10,S09,warning,Tell doctor right away if feeling sad or hopeless,Y
+S09-F11,S09,action,Call doctor if health problems get worse or new ones appear,Y
+S10-F01,S10,timing,"See diabetes provider every 3 to 6 months; check blood pressure, weight, feet",Y
+S10-F02,S10,timing,See dentist every 6 months,N
+S10-F03,S10,timing,Eye doctor checks eyes every year; more often if diabetes eye problems,Y
+S10-F04,S10,timing,"Provider checks foot pulses and reflexes at least once a year; look for calluses, infections, sores, thick toenails, loss of feeling (monofilament)",Y
+S10-F05,S10,timing,"If you have had foot ulcers before, see provider every 3 to 6 months",Y
+S10-F06,S10,number,A1C shows control over 3 months; normal under 5.7%; most people with diabetes aim for under 7%; some have a higher target set by provider,Y
+S10-F07,S10,timing,Cholesterol profile once a year for most adults with type 2 diabetes; more often if 40+ with high cholesterol or on cholesterol medicine,Y
+S10-F08,S10,action,Cholesterol test done in the morning after not eating since the night before,Y
+S10-F09,S10,timing,Blood pressure measured at every visit; ask about your goal,N
+S10-F10,S10,timing,Yearly urine test for albumin and yearly blood test for kidney function,Y
+S10-F11,S10,warning,"If on insulin/injections, provider checks injection sites for hard areas or fat lumps",N
+S10-F12,S10,exception,Provider may check abdomen for enlarged liver,N
+S11-F01,S11,action,"Create a discharge plan before leaving with providers, family or friends; it helps get right care and prevent return trip",Y
+S11-F02,S11,exception,"Discharge may be home or to another facility (nursing home, rehab); hospital has list; Medicare.gov care compare can be used",N
+S11-F03,S11,action,"You may need help with personal care, household care, health care (appointments, medicines, equipment)",N
+S11-F04,S11,action,"Ask nurse or discharge planner about special equipment or supplies you will need (bed, wheelchair, walker, oxygen, bandages, etc.)",Y
+S11-F05,S11,action,Read the nurse's instructions carefully; caregiver should also read and understand them,Y
+S11-F06,S11,action,"Plan includes a list of all medicines and how and when to take them, with new, stopped or changed medicines highlighted",Y
+S11-F07,S11,action,Plan includes how and when to change bandages and dressings,Y
+S11-F08,S11,action,"Plan includes dates, times, names and phone numbers for medical appointments",Y
+S11-F09,S11,action,"Plan includes who to call with questions, problems or an emergency",Y
+S11-F10,S11,action,"Plan includes description of medical problems including allergies, diet rules, and allowed activity level (stairs, carrying)",Y
+S11-F11,S11,exception,"Websites for help: Family Care Navigator, Eldercare Locator",N
+S12-F01,S12,warning,"Contact provider right away for redness, pain or yellow pus around injury (possible infection)",Y
+S12-F02,S12,number,Contact provider right away if bleeding does not stop after 10 minutes of direct pressure,Y
+S12-F03,S12,warning,Contact provider right away for new numbness or tingling around or beyond the wound,Y
+S12-F04,S12,number,Contact provider right away for fever of 100 F (37.7 C) or higher,Y
+S12-F05,S12,warning,Contact provider right away for pain that persists despite pain medicine,Y
+S12-F06,S12,warning,Contact provider right away if wound has split open or stitches/staples come out too soon,Y
+S12-F07,S12,timing,Keep stitches area clean and dry for first 24 to 48 hours; staples area completely dry for 24 to 48 hours,Y
+S12-F08,S12,timing,Then gently wash around site 1 to 2 times daily with cool water and soap; do not wash or rub stitches/staples directly,Y
+S12-F09,S12,action,Dab dry with clean towel; do not rub; avoid towel directly on stitches/staples,N
+S12-F10,S12,action,Replace bandage with a clean one and any treatment as directed by provider,N
+S12-F11,S12,action,"Provider should say when wound is checked and stitches/staples removed; if not, call for an appointment",Y
+S12-F12,S12,action,Keep activity to a minimum so wound does not reopen; keep hands clean when caring for wound,Y
+S12-F13,S12,action,Acetaminophen can be taken as directed for pain,N
+S12-F14,S12,exception,"Scalp laceration: OK to shampoo and wash gently, avoid excessive water",N
+S12-F15,S12,exception,Small cut can be cared for at home; large cut needs prompt medical attention,Y

@@ -1,0 +1,9 @@
+{
+  "vendor": "Google (Gemini API, google-genai SDK)",
+  "model_id": "gemini-3.5-flash",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_output_tokens": 8192,
+  "seed": 42,
+  "notes": "Same model and settings for Prompt A and Prompt B. Provider does not guarantee determinism; every raw output and timestamp is logged."
+}

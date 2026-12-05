@@ -1,0 +1,2 @@
+timestamp,source_id,condition,reviewer,decision,reason,edited_file,status_note
+2026-11-23T20:20:22,S10,A,R2,edit,Critical fact 7 (cholesterol profile): draft dropped the condition - source says people 40+ WITH high cholesterol or on cholesterol medicine may need more frequent testing; draft said anyone 40 or older. Restored the condition (flagged by both reviewers).,results/S10_A_edited_202022.txt,research-only non-clinician source-based review; NOT clinical approval

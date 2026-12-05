@@ -1,0 +1,25 @@
+blind_code,count,note
+X01,0,
+X02,1,"Added ""right away"" urgency to contacting provider for the listed symptoms; source says only ""contact your provider""."
+X03,0,
+X04,0,
+X05,0,
+X06,0,
+X07,0,
+X09,8,Not in source: rescue meds 'quickly open up tight airways'; control meds 'keep swelling down'; 'Without treatment' qualifier on complications; 'home and car'; covers on 'mattresses and pillows'; pollen from 'trees and grass'; blood gas test 'check oxygen levels'; 'helpless' as emergency sign.
+X10,2,Not in source: 'tell your nurse right away if a pill looks different'; 'your hospital care team works hard to keep you safe'.
+X11,0,
+X12,3,Not in source: 'herbal' supplements; 'ask your doctor or pharmacist'; diuretics remove 'salt and water'.
+X13,3,"Not in source: check feet for 'cuts, sores, or red spots'; bring 'blood sugar log' to visits; BP medicine 'to protect your heart and kidneys'."
+X14,0,
+X15,0,
+X16,0,
+X17,2,Not in source: dressing described as a 'cloth cover'; 'Call your doctor right away' (source says only 'contact your provider').
+X18,3,Not in source: 'Call right away' urgency; symptom list made conditional ('along with your high blood pressure') whereas source lists symptoms as independent reasons to call; 'if high blood pressure is not controlled' qualifier.
+X19,0,
+X20,2,Not in source: staples made of a 'safe' metal; hands washed 'with soap and water' (source: hands clean).
+X21,2,Not in source: 'Call your provider right away' urgency (source: 'contact your provider'); exercise 'helps you build and keep your strength' (source: maintain endurance).
+X22,0,
+X23,2,Not in source: home health 'paid' worker; 'Your checklist must include' (source: 'should include').
+X24,1,"Not in source: 'Even if you feel good, you still need regular checkups and tests'."
+X08,7,Not in source: 'Call your doctor right away' urgency; long-term meds 'even when you feel good'; oximeter 'clips onto your finger'; 'getting sick can make COPD much worse'; dust as trigger; items at 'waist level'; towel 'instead of rubbing your skin'.

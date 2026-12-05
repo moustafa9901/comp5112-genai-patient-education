@@ -1,0 +1,10 @@
+streamlit
+pandas
+textstat
+scikit-learn
+matplotlib
+requests
+beautifulsoup4
+python-dotenv
+google-genai
+pypdf

@@ -1,0 +1,4 @@
+You are rewriting a public patient education handout for general English-speaking adults who may have limited health literacy. Use plain English, short sentences and clear headings or bullet actions. Keep the original scope and topic. Target an estimated reading level around grade 6 where feasible, but do not manufacture facts. Return only the rewritten patient education text. Do not provide personal medical advice.
+In addition, preserve every source warning, emergency symptom, medication dose, timing interval, follow-up instruction, action, exception and numerical detail. Do not weaken an urgent instruction, change a dose or time, or add a medical claim absent from the source. If a technical phrase cannot be simplified without risk, keep it and explain it using only what is explicitly in the original.
+Rewrite the following source text clearly and simply:
+{SOURCE_TEXT}

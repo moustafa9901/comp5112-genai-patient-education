@@ -1,0 +1,13 @@
+source_id,category,title,publisher,url,retrieved,word_count,sha256_16,status,error
+S01,chronic_self_care,Type 2 diabetes - self-care,MedlinePlus,https://medlineplus.gov/ency/patientinstructions/000328.htm,2026-11-23,1417,85b43501eb86d8df,ok,
+S02,chronic_self_care,Controlling your high blood pressure,MedlinePlus,https://www.medlineplus.gov/ency/patientinstructions/000101.htm,2026-11-23,805,2d7f311f798a02df,ok,
+S03,chronic_self_care,COPD - adults - discharge,MedlinePlus,https://www.medlineplus.gov/ency/patientinstructions/000009.htm,2026-11-23,1001,f9d0b98cec15004f,ok,
+S04,chronic_self_care,Asthma management,MedlinePlus,https://medlineplus.gov/ency/article/000141.htm,2026-11-23,1591,6474872705009136,ok,
+S05,medication_safety,Take Charge of Your Diabetes Medicines,CDC,https://www.cdc.gov/diabetes/articles/diabetes-and-your-medicines.html,2026-11-23,433,283db3798c701140,ok,script got HTTP 403; text captured via browser pane (same cleaning rule: title+body headings/paragraphs/list items; footer boilerplate removed)
+S06,medication_safety,High blood pressure medications,MedlinePlus,https://www.medlineplus.gov/ency/article/007484.htm,2026-11-23,922,66470f3888e6beef,ok,
+S07,medication_safety,Surgical wound care - open,MedlinePlus,https://www.medlineplus.gov/ency/patientinstructions/000040.htm,2026-11-23,707,8c5a751462bd7b29,ok,
+S08,medication_safety,Medicine safety during your hospital stay,MedlinePlus,https://www.medlineplus.gov/ency/patientinstructions/000501.htm,2026-11-23,881,a2e24410a554e8a5,ok,
+S09,prevention_followup,Your Diabetes Care Schedule,CDC,https://www.cdc.gov/diabetes/treatment/your-diabetes-care-schedule.html,2026-11-23,480,055c9b48279fba33,ok,script got HTTP 403; text captured via browser pane (same cleaning rule: title+body headings/paragraphs/list items; footer boilerplate removed)
+S10,prevention_followup,Diabetes tests and checkups,MedlinePlus,https://www.medlineplus.gov/ency/patientinstructions/000082.htm,2026-11-23,522,e9789599a180a455,ok,
+S11,prevention_followup,Leaving the hospital - your discharge plan,MedlinePlus,https://www.medlineplus.gov/ency/patientinstructions/000867.htm,2026-11-23,539,e4692dd3fc10de42,ok,
+S12,prevention_followup,Laceration - sutures or staples - at home,MedlinePlus,https://www.medlineplus.gov/ency/patientinstructions/000498.htm,2026-11-23,672,b36a45e66d1dcb11,ok,
