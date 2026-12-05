@@ -49,3 +49,8 @@ Careful: `fetch` overwrites the saved sources, including the two hand-captured p
 ## Limits
 12 sources and one model, so no generalisation. The two reviewers are friends of the authors, not clinicians. The audit measures fidelity to the source, not clinical correctness.
 Readability formulas do not measure understanding. Understandability scoring (PEMAT-P) is future work. No patient testing.
+
+## Source text copyright
+The handouts in `data/` and the AI rewrites derived from them are included for course research and reproducibility only.
+MedlinePlus Medical Encyclopedia pages (S01-S04, S06-S08, S10-S12) are copyrighted by A.D.A.M., Inc.; S05 and S09 are from the CDC.
+No licence to reuse that content is granted here. Original URLs are listed in `data/source_manifest.csv`.
